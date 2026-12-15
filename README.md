@@ -79,4 +79,5 @@ It only sends GET requests, so it can never change data in SAP.
 
 OpenCode calls the `sap-po` tools, reads the data from SAP and answers you:
 
-<img width="1936" height="1360" alt="image" src="https://github.com/user-attachments/assets/ade16066-52ff-4db3-ac09-57201e370e76" />
+<img width="776" height="404" alt="image" src="https://github.com/user-attachments/assets/36b3be90-e336-4563-9ed3-07393774a235" />
+
